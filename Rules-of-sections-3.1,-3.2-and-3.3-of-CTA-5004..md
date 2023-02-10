@@ -2,7 +2,7 @@ This chart shows the parameters that each of the keys must comply. Not every key
 
 ![image](https://user-images.githubusercontent.com/124176760/218163942-27c5973d-0eb9-490e-8c83-6c5fb89493f1.png)
 
-Another thing to take into consideration are the payload definitions for the JSON and the Header/Query Argument transmitions. Again, this is a summary of sections 3.1 and 3.2 of CTA-5004 to facilitate the reading and any further information regarding this can be found in CTA-5004.
+Another thing to take into consideration are the payload definitions for the JSON and the Header/Query Argument transmissions. Again, this is a summary of sections 3.1 and 3.2 of CTA-5004 to facilitate the reading and any further information regarding this can be found in CTA-5004.
 
 ### **Payload definition for JSON transmission:**
 
@@ -19,7 +19,7 @@ Another thing to take into consideration are the payload definitions for the JSO
 2. Key-value pairs MUST be separated by = (Unicode 0x3D), except if the type is Boolean. In this case, if the value is TRUE, omit the = and the value.
 3. Successive key/value pairs MUST be delimited by a comma Unicode 0x2C
 4. Key names are reserved. Custom key names MUST carry a hyphenated prefix.
-5. For header transmittion, the defined headers are:
+5. For header transmission, the defined headers are:
 > - CMCD-Request: keys whose values vary with each request.
 > - CMCD-Object: keys whose values vary with the object being requested.
 > - CMCD-Status: keys whose values do not vary with every request or object.
