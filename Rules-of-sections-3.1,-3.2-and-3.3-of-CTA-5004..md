@@ -15,7 +15,7 @@ Another thing to take into consideration are the payload definitions for the JSO
 
 ### **Payload definition for Headers and Query Argument transmission**
 
-1. All information in the payload MUST be represented as <key> = <pairs>.
+1. All information in the payload MUST be represented as key = pairs.
 2. Key-value pairs MUST be separated by = (Unicode 0x3D), except if the type is Boolean. In this case, if the value is TRUE, omit the = and the value.
 3. Successive key/value pairs MUST be delimited by a comma Unicode 0x2C
 4. Key names are reserved. Custom key names MUST carry a hyphenated prefix.
